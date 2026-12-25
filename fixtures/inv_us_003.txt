@@ -1,0 +1,7 @@
+Lumen Copy Shop
+Vendor: Lumen Copy Shop
+Invoice #: LC-9001
+Date: 2026-07-01
+Printing services               $60.00
+Subtotal                        $60.00
+Total                           $60.00

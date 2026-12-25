@@ -1,0 +1,629 @@
+{
+  "evaluation_scope": "Measured on programmatically rendered, clean synthetic sample fixtures. With ocr_backend == 'fixture_text', the rendered source text is replayed as the OCR input: these metrics measure preprocessing execution, normalization, parsing, schema validation and warning checks — not real-world receipt accuracy and not Tesseract recognition accuracy.",
+  "label": "Measured on rendered sample fixtures (clean synthetic)",
+  "ocr_backend": "fixture_text",
+  "tesseract_available": false,
+  "fixture_count": 7,
+  "generated_at": "2026-12-25T14:01:56+00:00",
+  "metrics": {
+    "fields": {
+      "vendor": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "invoice_number": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "date": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "currency": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "subtotal": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "support": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "tax": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "total": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "support": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "macro_f1": 1.0,
+    "overall": {
+      "tp": 47,
+      "fp": 0,
+      "fn": 0,
+      "support": 47,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "text_layer": {
+    "cer": 0.0,
+    "wer": 0.0,
+    "exact_matches": 7
+  },
+  "warning_checks": {
+    "total": 4,
+    "failed": 0
+  },
+  "per_fixture": [
+    {
+      "fixture_id": "inv_eu_002",
+      "description": "English/EU receipt in EUR with DD/MM/YYYY date and VAT",
+      "language": "en",
+      "fields": {
+        "vendor": {
+          "expected": "Cafe Milano S.r.l.",
+          "predicted": "Cafe Milano S.r.l.",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "R-7781",
+          "predicted": "R-7781",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "2026-04-14",
+          "predicted": "2026-04-14",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "EUR",
+          "predicted": "EUR",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "18.50",
+          "predicted": "18.50",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": "3.70",
+          "predicted": "3.70",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": "22.20",
+          "predicted": "22.20",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 1.0
+    },
+    {
+      "fixture_id": "inv_fa_001",
+      "description": "Persian invoice with Persian digits and thousands separators (IRR)",
+      "language": "fa",
+      "fields": {
+        "vendor": {
+          "expected": "فروشگاه نمونه پارس",
+          "predicted": "فروشگاه نمونه پارس",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "ف-1405-17",
+          "predicted": "ف-1405-17",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "2026-05-12",
+          "predicted": "2026-05-12",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "IRR",
+          "predicted": "IRR",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "1250000.00",
+          "predicted": "1250000",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": "125000.00",
+          "predicted": "125000",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": "1375000.00",
+          "predicted": "1375000",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 1.0
+    },
+    {
+      "fixture_id": "inv_fa_002",
+      "description": "Persian invoice in Toman with Persian digits and a Jalali date",
+      "language": "fa",
+      "fields": {
+        "vendor": {
+          "expected": "دفتر خدمات فنی آریا",
+          "predicted": "دفتر خدمات فنی آریا",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "0042",
+          "predicted": "0042",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "1404/09/24",
+          "predicted": "1404/09/24",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "TOMAN",
+          "predicted": "TOMAN",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "450000.00",
+          "predicted": "450000",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": "45000.00",
+          "predicted": "45000",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": "495000.00",
+          "predicted": "495000",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [
+        "date '1404/09/24' appears to be Jalali (Solar Hijri); kept as normalized string without Gregorian conversion"
+      ],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 1.0
+    },
+    {
+      "fixture_id": "inv_us_001",
+      "description": "Clean English invoice in USD with explicit VAT line",
+      "language": "en",
+      "fields": {
+        "vendor": {
+          "expected": "Acme Office Supply LLC",
+          "predicted": "Acme Office Supply LLC",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "INV-2026-0042",
+          "predicted": "INV-2026-0042",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "2026-03-14",
+          "predicted": "2026-03-14",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "USD",
+          "predicted": "USD",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "240.00",
+          "predicted": "240.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": "19.20",
+          "predicted": "19.20",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": "259.20",
+          "predicted": "259.20",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 1.0
+    },
+    {
+      "fixture_id": "inv_us_003",
+      "description": "English invoice with no tax line (missing tax edge case)",
+      "language": "en",
+      "fields": {
+        "vendor": {
+          "expected": "Lumen Copy Shop",
+          "predicted": "Lumen Copy Shop",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "LC-9001",
+          "predicted": "LC-9001",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "2026-07-01",
+          "predicted": "2026-07-01",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "USD",
+          "predicted": "USD",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "60.00",
+          "predicted": "60.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": null,
+          "predicted": null,
+          "match": false,
+          "status": "tn",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": "60.00",
+          "predicted": "60.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [
+        "tax not found"
+      ],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 0.9
+    },
+    {
+      "fixture_id": "inv_us_004",
+      "description": "English invoice with a malformed total line (Total: N/A)",
+      "language": "en",
+      "fields": {
+        "vendor": {
+          "expected": "Northwind Hardware",
+          "predicted": "Northwind Hardware",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "NH-555",
+          "predicted": "NH-555",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "2026-08-19",
+          "predicted": "2026-08-19",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "USD",
+          "predicted": "USD",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "200.00",
+          "predicted": "200.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": "16.00",
+          "predicted": "16.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": null,
+          "predicted": null,
+          "match": false,
+          "status": "tn",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [
+        "malformed total line: 'Total N/A'"
+      ],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 0.7
+    },
+    {
+      "fixture_id": "inv_us_005",
+      "description": "English invoice whose subtotal + tax does not equal total",
+      "language": "en",
+      "fields": {
+        "vendor": {
+          "expected": "Beacon Print Studio",
+          "predicted": "Beacon Print Studio",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "invoice_number": {
+          "expected": "BP-310",
+          "predicted": "BP-310",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "date": {
+          "expected": "2026-09-02",
+          "predicted": "2026-09-02",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "currency": {
+          "expected": "USD",
+          "predicted": "USD",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "subtotal": {
+          "expected": "100.00",
+          "predicted": "100.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "tax": {
+          "expected": "8.00",
+          "predicted": "8.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "total": {
+          "expected": "110.00",
+          "predicted": "110.00",
+          "match": true,
+          "status": "tp",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "warnings": [
+        "arithmetic mismatch: subtotal + tax = 108.00, total = 110.00 (difference 2.00)"
+      ],
+      "missing_expected_warnings": [],
+      "char_error_rate": 0.0,
+      "word_error_rate": 0.0,
+      "confidence": 0.95
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "fixture_id": "inv_eu_002",
+  "description": "English/EU receipt in EUR with DD/MM/YYYY date and VAT",
+  "language": "en",
+  "image": "inv_eu_002.png",
+  "text_file": "inv_eu_002.txt",
+  "fields": {
+    "vendor": "Cafe Milano S.r.l.",
+    "invoice_number": "R-7781",
+    "date": "2026-04-14",
+    "currency": "EUR",
+    "subtotal": "18.50",
+    "tax": "3.70",
+    "total": "22.20"
+  },
+  "expected_warning_substrings": [],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

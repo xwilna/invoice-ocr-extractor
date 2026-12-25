@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-ocr-extractor"
+version = "0.1.0"
+description = "End-to-end invoice & receipt OCR + structured JSON extraction pipeline with FastAPI, Persian/Arabic digit normalization and field-level evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ilya (@xwilna)" }]
+keywords = ["ocr", "invoice", "receipt", "fastapi", "tesseract", "persian", "extraction"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: English",
+    "Natural Language :: Persian",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "pydantic>=2.6",
+    "pillow>=10.0",
+    "numpy>=1.26",
+    "python-multipart>=0.0.9",
+    "pytesseract>=0.3.10",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+]
+fixtures = [
+    "arabic-reshaper>=3.0",
+    "python-bidi>=0.6",
+]
+
+[project.scripts]
+invoice-ocr-evaluate = "invoice_ocr.evaluate:main"
+invoice-ocr-fixtures = "invoice_ocr.fixtures:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

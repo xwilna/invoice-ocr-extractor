@@ -1,0 +1,18 @@
+{
+  "fixture_id": "inv_fa_001",
+  "description": "Persian invoice with Persian digits and thousands separators (IRR)",
+  "language": "fa",
+  "image": "inv_fa_001.png",
+  "text_file": "inv_fa_001.txt",
+  "fields": {
+    "vendor": "فروشگاه نمونه پارس",
+    "invoice_number": "ف-1405-17",
+    "date": "2026-05-12",
+    "currency": "IRR",
+    "subtotal": "1250000.00",
+    "tax": "125000.00",
+    "total": "1375000.00"
+  },
+  "expected_warning_substrings": [],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

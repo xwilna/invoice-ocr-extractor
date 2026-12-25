@@ -1,0 +1,9 @@
+Cafe Milano
+Vendor: Cafe Milano S.r.l.
+Receipt #: R-7781
+Date: 14/04/2026
+Espresso x2                    €6.00
+Croissant x2                   €12.50
+Subtotal                       €18.50
+VAT (20%)                       €3.70
+Total                          €22.20

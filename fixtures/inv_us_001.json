@@ -1,0 +1,18 @@
+{
+  "fixture_id": "inv_us_001",
+  "description": "Clean English invoice in USD with explicit VAT line",
+  "language": "en",
+  "image": "inv_us_001.png",
+  "text_file": "inv_us_001.txt",
+  "fields": {
+    "vendor": "Acme Office Supply LLC",
+    "invoice_number": "INV-2026-0042",
+    "date": "2026-03-14",
+    "currency": "USD",
+    "subtotal": "240.00",
+    "tax": "19.20",
+    "total": "259.20"
+  },
+  "expected_warning_substrings": [],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

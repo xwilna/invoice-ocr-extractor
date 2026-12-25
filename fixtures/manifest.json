@@ -1,0 +1,63 @@
+{
+  "generator": "invoice_ocr.fixtures",
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts.",
+  "fixture_count": 7,
+  "fixtures": [
+    {
+      "fixture_id": "inv_us_001",
+      "description": "Clean English invoice in USD with explicit VAT line",
+      "language": "en",
+      "image": "inv_us_001.png",
+      "text_file": "inv_us_001.txt",
+      "json_file": "inv_us_001.json"
+    },
+    {
+      "fixture_id": "inv_eu_002",
+      "description": "English/EU receipt in EUR with DD/MM/YYYY date and VAT",
+      "language": "en",
+      "image": "inv_eu_002.png",
+      "text_file": "inv_eu_002.txt",
+      "json_file": "inv_eu_002.json"
+    },
+    {
+      "fixture_id": "inv_fa_001",
+      "description": "Persian invoice with Persian digits and thousands separators (IRR)",
+      "language": "fa",
+      "image": "inv_fa_001.png",
+      "text_file": "inv_fa_001.txt",
+      "json_file": "inv_fa_001.json"
+    },
+    {
+      "fixture_id": "inv_fa_002",
+      "description": "Persian invoice in Toman with Persian digits and a Jalali date",
+      "language": "fa",
+      "image": "inv_fa_002.png",
+      "text_file": "inv_fa_002.txt",
+      "json_file": "inv_fa_002.json"
+    },
+    {
+      "fixture_id": "inv_us_003",
+      "description": "English invoice with no tax line (missing tax edge case)",
+      "language": "en",
+      "image": "inv_us_003.png",
+      "text_file": "inv_us_003.txt",
+      "json_file": "inv_us_003.json"
+    },
+    {
+      "fixture_id": "inv_us_004",
+      "description": "English invoice with a malformed total line (Total: N/A)",
+      "language": "en",
+      "image": "inv_us_004.png",
+      "text_file": "inv_us_004.txt",
+      "json_file": "inv_us_004.json"
+    },
+    {
+      "fixture_id": "inv_us_005",
+      "description": "English invoice whose subtotal + tax does not equal total",
+      "language": "en",
+      "image": "inv_us_005.png",
+      "text_file": "inv_us_005.txt",
+      "json_file": "inv_us_005.json"
+    }
+  ]
+}

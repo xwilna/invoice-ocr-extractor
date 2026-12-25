@@ -1,0 +1,20 @@
+{
+  "fixture_id": "inv_us_004",
+  "description": "English invoice with a malformed total line (Total: N/A)",
+  "language": "en",
+  "image": "inv_us_004.png",
+  "text_file": "inv_us_004.txt",
+  "fields": {
+    "vendor": "Northwind Hardware",
+    "invoice_number": "NH-555",
+    "date": "2026-08-19",
+    "currency": "USD",
+    "subtotal": "200.00",
+    "tax": "16.00",
+    "total": null
+  },
+  "expected_warning_substrings": [
+    "malformed total"
+  ],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

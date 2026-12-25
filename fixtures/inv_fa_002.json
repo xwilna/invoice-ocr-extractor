@@ -1,0 +1,20 @@
+{
+  "fixture_id": "inv_fa_002",
+  "description": "Persian invoice in Toman with Persian digits and a Jalali date",
+  "language": "fa",
+  "image": "inv_fa_002.png",
+  "text_file": "inv_fa_002.txt",
+  "fields": {
+    "vendor": "دفتر خدمات فنی آریا",
+    "invoice_number": "0042",
+    "date": "1404/09/24",
+    "currency": "TOMAN",
+    "subtotal": "450000.00",
+    "tax": "45000.00",
+    "total": "495000.00"
+  },
+  "expected_warning_substrings": [
+    "Jalali"
+  ],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

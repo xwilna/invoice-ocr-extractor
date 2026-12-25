@@ -1,0 +1,8 @@
+Northwind Hardware
+Vendor: Northwind Hardware
+Invoice No: NH-555
+Date: 2026-08-19
+Paint and supplies              $200.00
+Subtotal                        $200.00
+Tax (8%)                         $16.00
+Total                             N/A

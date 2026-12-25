@@ -1,0 +1,20 @@
+{
+  "fixture_id": "inv_us_003",
+  "description": "English invoice with no tax line (missing tax edge case)",
+  "language": "en",
+  "image": "inv_us_003.png",
+  "text_file": "inv_us_003.txt",
+  "fields": {
+    "vendor": "Lumen Copy Shop",
+    "invoice_number": "LC-9001",
+    "date": "2026-07-01",
+    "currency": "USD",
+    "subtotal": "60.00",
+    "tax": null,
+    "total": "60.00"
+  },
+  "expected_warning_substrings": [
+    "tax not found"
+  ],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

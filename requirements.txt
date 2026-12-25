@@ -1,0 +1,9 @@
+# Runtime dependencies (install the OS `tesseract-ocr` binary separately,
+# or use the provided Dockerfile which bundles it).
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pillow>=10.0
+numpy>=1.26
+python-multipart>=0.0.9
+pytesseract>=0.3.10

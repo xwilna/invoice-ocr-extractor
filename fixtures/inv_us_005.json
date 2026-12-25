@@ -1,0 +1,20 @@
+{
+  "fixture_id": "inv_us_005",
+  "description": "English invoice whose subtotal + tax does not equal total",
+  "language": "en",
+  "image": "inv_us_005.png",
+  "text_file": "inv_us_005.txt",
+  "fields": {
+    "vendor": "Beacon Print Studio",
+    "invoice_number": "BP-310",
+    "date": "2026-09-02",
+    "currency": "USD",
+    "subtotal": "100.00",
+    "tax": "8.00",
+    "total": "110.00"
+  },
+  "expected_warning_substrings": [
+    "arithmetic mismatch"
+  ],
+  "disclaimer": "Programmatically rendered, clean synthetic sample fixtures for pipeline testing and demo evaluation — not real scanned receipts."
+}

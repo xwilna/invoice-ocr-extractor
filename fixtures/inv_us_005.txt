@@ -1,0 +1,7 @@
+Beacon Print Studio
+Vendor: Beacon Print Studio
+Invoice No: BP-310
+Date: 2026-09-02
+Subtotal                        $100.00
+Tax (8%)                          $8.00
+Total                           $110.00
